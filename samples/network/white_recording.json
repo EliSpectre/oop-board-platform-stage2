@@ -1,0 +1,133 @@
+{
+  "format": "ln-match-recording",
+  "version": 2,
+  "match_id": "eb93a2cff8f54bb188aeb4fabbeab439",
+  "players": [
+    {
+      "kind": "human",
+      "level": 0,
+      "account_id": null,
+      "username": null
+    },
+    {
+      "kind": "human",
+      "level": 0,
+      "account_id": null,
+      "username": null
+    }
+  ],
+  "game": {
+    "format": "ln-board-platform",
+    "version": 1,
+    "rule_version": "area-psk-no-suicide-7.5/freestyle-v1",
+    "config": {
+      "kind": "reversi",
+      "size": 8
+    },
+    "events": [
+      {
+        "type": "play",
+        "row": 3,
+        "col": 4
+      },
+      {
+        "type": "play",
+        "row": 3,
+        "col": 3
+      },
+      {
+        "type": "resign"
+      }
+    ],
+    "snapshot": {
+      "board": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "turn": 1,
+      "passes": 0,
+      "captures": [
+        1,
+        1
+      ],
+      "last_move": [
+        3,
+        3
+      ],
+      "outcome": {
+        "winner": 2,
+        "reason": "黑方投子认负",
+        "black_score": null,
+        "white_score": null,
+        "neutral": null
+      },
+      "undo_counts": [
+        0,
+        0
+      ],
+      "history_length": 3
+    }
+  }
+}

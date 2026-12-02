@@ -1,0 +1,133 @@
+{
+  "format": "ln-match-recording",
+  "version": 2,
+  "match_id": "ebbbe30a1f894d4fa253a9fae5824a09",
+  "players": [
+    {
+      "kind": "human",
+      "level": 0,
+      "account_id": "584f5f94823d45f8816da6cd0520bd4e",
+      "username": "demo_black"
+    },
+    {
+      "kind": "human",
+      "level": 0,
+      "account_id": "14ea32a4ee604141a54dc5ffca0821c4",
+      "username": "demo_white"
+    }
+  ],
+  "game": {
+    "format": "ln-board-platform",
+    "version": 1,
+    "rule_version": "area-psk-no-suicide-7.5/freestyle-v1",
+    "config": {
+      "kind": "reversi",
+      "size": 8
+    },
+    "events": [
+      {
+        "type": "play",
+        "row": 3,
+        "col": 4
+      },
+      {
+        "type": "play",
+        "row": 3,
+        "col": 3
+      },
+      {
+        "type": "resign"
+      }
+    ],
+    "snapshot": {
+      "board": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "turn": 1,
+      "passes": 0,
+      "captures": [
+        1,
+        1
+      ],
+      "last_move": [
+        3,
+        3
+      ],
+      "outcome": {
+        "winner": 2,
+        "reason": "黑方投子认负",
+        "black_score": null,
+        "white_score": null,
+        "neutral": null
+      },
+      "undo_counts": [
+        0,
+        0
+      ],
+      "history_length": 3
+    }
+  }
+}

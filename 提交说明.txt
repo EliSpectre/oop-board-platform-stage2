@@ -1,34 +1,51 @@
-面向对象大作业 第一阶段
-姓名：连牛　学号：2026214251
+面向对象大作业 第二阶段（完整设计）
+连牛　2026214251　计算机技术　深计硕61班
 
-一、提交链接已经补齐
-代码仓库（公开，含完整Commit记录）：
-https://github.com/EliSpectre/oop-board-platform
-清华网盘演示视频：
-https://cloud.tsinghua.edu.cn/d/f29c8697422640b9896c/
+一、已经完成
+在第一阶段基础上增加黑白棋、三级AI、玩家/AI组合、账号战绩、录像保存和只读回放。
+附加题：真实UCT MCTS三级AI、局域网双客户端对战均已完成；第一阶段图形界面继续保留。
+115项测试在Python3.12.14与3.9.1均通过，保留原57项测试。
+正式换色测试：二级对一级28胜4负；三级对二级31胜1负，每组32盘，全部棋谱在仓库。
 
-二、可以直接提交的文件
-docs/设计文档.pdf：10页设计文档，首页已填入可点击的仓库和视频链接。
-源码、GUI、演示视频、测试及运行记录都在本项目中，且已推送GitHub。
-你接下来把设计文档上传至网络学堂即可，按课程要求核对分享链接访问权限。
-本次没有执行网络学堂提交。
+二、代码仓库（公开，保留Commit记录）
+https://github.com/EliSpectre/oop-board-platform-stage2
+第一阶段仓库独立保留；第二阶段没有推送到旧仓库。
 
-三、后续更新代码
-本地隐藏的.git/保留完整开发历史，origin已指向上述GitHub仓库。
-修改后运行测试，再使用：
-git add .
-git commit -m "说明本次修改"
-git push origin main
-如代码结果变化，应同步更新设计文档、视频与材料清单，避免提交过时结果。
+三、演示视频（由本人上传）
+本地相对路径：media/第二阶段演示.mp4
+时长：3分59.5秒；1280×720；H.264/AAC；中文离线配音。
+视频从真实客户端/后端及独立TCP进程状态自动渲染，包含主要功能和两个附加题，不是人工桌面录屏。
+本次未上传第二阶段视频，PDF首页视频链接栏留空，等待本人上传清华网盘后填写。
+不要复用第一阶段视频链接。
 
-四、本机运行与检查
-python main.py --ui cli
-python main.py --ui gui
+四、提交前最后一步
+1. 将本地MP4上传清华网盘，取得允许教师访问的真实链接及必要提取码。
+2. 在设计PDF首页“清华网盘视频链接”表单中填写并另存；或运行：
+   python -B tools/fill_links.py --video "真实第二阶段清华网盘链接"
+   生成 docs/设计文档_提交版.pdf，原设计文档保持不变。
+3. 将填好两条链接的设计文档通过网络学堂提交，按课程要求检查访问权限。
+本次未代交网络学堂。
+
+五、提交压缩包的内容
+按此前要求，第二阶段.zip只保留 docs/设计文档.pdf 和本说明。
+代码已经通过GitHub提供，视频另行上传；本地完整项目目录仍保留源码、测试和视频。
+上传视频并生成提交版后，可用提交版PDF替换压缩包中的文档。
+
+六、运行
+Python3.9+，普通对战仅标准库；GUI需可用Tcl/Tk。
+python -B main.py --ui gui
+python -B main.py --ui cli
 python -B -m unittest discover -s tests -v
 python -B tools/verify_submission.py
-GUI需要带Tk支持的Python。完整使用说明见README.md。
+Windows可运行：powershell -ExecutionPolicy Bypass -File .\run.ps1 -Task gui
 
-五、视频说明
-media/第一阶段演示.mp4时长4分19.9秒，含中文配音和操作字幕。
-视频由真实客户端/后端执行验收指令后生成画面，不是人工操作桌面录屏。
-配音稿、章节、源码和实际运行记录均已保留。
+网络示例（三个终端）：
+python -B main.py --server --host 127.0.0.1 --port 8765
+python -B main.py --connect 127.0.0.1:8765 --seat black --ui gui
+python -B main.py --connect 127.0.0.1:8765 --seat white --ui gui
+黑方开局，双方分别选择黑白座位；可信局域网跨电脑时使用服务器实际IP。
+
+七、数据说明
+账户默认保存在本地data目录，不上传Git；全部演示账户为合成数据。
+三级AI仅标准8路黑白棋。网络为可信课堂局域网模式，没有TLS。
+完整算法、UML、真实输入输出、边界与复现方法见16页设计PDF和README。

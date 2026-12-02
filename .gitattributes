@@ -1,5 +1,5 @@
 * text=auto eol=lf
-*.pdf -text
-*.png -text
-*.mp4 -text
-*.wav -text
+*.pdf binary
+*.png binary
+*.mp4 binary
+*.wav binary

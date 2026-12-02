@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "pdf_pages": 16,
+  "pdf_form_fields": {
+    "repositoryurl": "https://github.com/EliSpectre/oop-board-platform-stage2",
+    "videourl": ""
+  },
+  "canonical_fields_match_widgets": true,
+  "form_appearances_present": true,
+  "repository_clickable": true,
+  "video_field_intentionally_empty": true,
+  "all_pdf_pages_visually_reviewed": true,
+  "video_representative_frames_reviewed": 5,
+  "full_video_decode_exit_code": 0,
+  "video_duration_seconds": 239.5,
+  "video_upload_performed": false,
+  "checks_date": "2026-12-02",
+  "code_output_frames": "none"
+}

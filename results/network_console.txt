@@ -1,0 +1,2 @@
+black process synchronized revision=4, winner=white
+white process synchronized revision=4, winner=white

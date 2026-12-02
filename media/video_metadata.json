@@ -1,0 +1,80 @@
+{
+  "duration_seconds": 239.5,
+  "fps": 10,
+  "resolution": [
+    1280,
+    720
+  ],
+  "frames": 2395,
+  "video_codec": "H.264",
+  "audio_codec": "AAC",
+  "voice": "offline Microsoft Huihui generic TTS",
+  "capture_type": "automatic rendering from actual backend and independent TCP process traces; not desktop capture",
+  "uploaded_by_agent": false,
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "账户登录与黑白棋规则",
+      "start": 0.0,
+      "end": 35.0,
+      "commands": 10,
+      "narration_seconds": 32.95219954648526
+    },
+    {
+      "chapter": 2,
+      "title": "录像保存、逐帧回放与重复计分保护",
+      "start": 35.0,
+      "end": 64.9,
+      "commands": 8,
+      "narration_seconds": 27.884807256235828
+    },
+    {
+      "chapter": 3,
+      "title": "玩家对AI与自动应答",
+      "start": 64.9,
+      "end": 87.2,
+      "commands": 5,
+      "narration_seconds": 20.246621315192744
+    },
+    {
+      "chapter": 4,
+      "title": "AI对AI整局自动对战",
+      "start": 87.2,
+      "end": 112.2,
+      "commands": 64,
+      "narration_seconds": 22.94077097505669
+    },
+    {
+      "chapter": 5,
+      "title": "附加题 三级MCTS与强度验证",
+      "start": 112.2,
+      "end": 148.6,
+      "commands": 7,
+      "narration_seconds": 34.330884353741496
+    },
+    {
+      "chapter": 6,
+      "title": "第一阶段功能继续可用",
+      "start": 148.6,
+      "end": 174.8,
+      "commands": 26,
+      "narration_seconds": 24.18027210884354
+    },
+    {
+      "chapter": 7,
+      "title": "附加题 两个独立客户端网络对战",
+      "start": 174.8,
+      "end": 206.2,
+      "commands": 4,
+      "narration_seconds": 29.33877551020408
+    },
+    {
+      "chapter": 8,
+      "title": "验证结果与交付材料",
+      "start": 206.2,
+      "end": 239.5,
+      "commands": 1,
+      "narration_seconds": 31.278004535147392
+    }
+  ]
+}

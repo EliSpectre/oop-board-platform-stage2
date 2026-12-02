@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "commands": 125,
+  "local_commands": 121,
+  "network_commands": 4,
+  "invalid_rejections": 4,
+  "synthetic_accounts_only": true,
+  "passwords_in_trace": false,
+  "chapter_count": 8
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="20" y="20" width="510" height="142" fill="white" stroke="#222" stroke-width="1.6"/>
+<polyline points="20,58 530,58" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="20,78 530,78" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="275.0" y="46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="bold">RecordingStore : JsonGameStore</text>
+<text x="30" y="103" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ document(): v2 envelope + v1 game</text>
+<text x="30" y="127" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ decode(): schema + event validation</text>
+<text x="30" y="151" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ load(): GameSession</text>
+<rect x="680" y="20" width="500" height="130" fill="white" stroke="#222" stroke-width="1.6"/>
+<polyline points="680,58 1180,58" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="680,90 1180,90" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="930.0" y="46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="bold">ReplayController</text>
+<text x="690" y="80" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ frames: list[ReplayFrame]; index</text>
+<text x="690" y="115" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ current: ReplayFrame</text>
+<text x="690" y="139" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ seek(index): str</text>
+<rect x="680" y="350" width="500" height="106" fill="white" stroke="#222" stroke-width="1.6"/>
+<polyline points="680,388 1180,388" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="680,444 1180,444" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="930.0" y="376" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="bold">ReplayFrame &lt;&lt;frozen&gt;&gt;</text>
+<text x="690" y="410" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ config; position; undo_counts</text>
+<text x="690" y="434" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ history_length; action_label</text>
+<rect x="20" y="350" width="510" height="106" fill="white" stroke="#222" stroke-width="1.6"/>
+<polyline points="20,388 530,388" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="20,420 530,420" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="275.0" y="376" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="bold">GameSession</text>
+<text x="30" y="410" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ recorded_players; recording_id</text>
+<text x="30" y="445" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ execute(action): str</text>
+<polyline points="530,125 680,125" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="7 5"/>
+<polyline points="668.0,132.0 680,125 668.0,118.0" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="600" y="105" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" font-weight="normal">loads</text>
+<polyline points="930,150 930,350" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="923.0,338.0 930,350 937.0,338.0" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="945" y="270" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">1..*</text>
+<polyline points="800,150 800,290 275,290 275,350" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="7 5"/>
+<polyline points="268.0,338.0 275,350 282.0,338.0" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="600" y="603" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" font-weight="normal">Frames are reconstructed by replaying every successful action, including undo and resign.</text>
+</svg>

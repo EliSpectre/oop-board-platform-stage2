@@ -1,0 +1,139 @@
+{
+  "format": "ln-match-recording",
+  "version": 2,
+  "match_id": "73ce6ec8327b45409cfd19c401f5a20c",
+  "players": [
+    {
+      "kind": "ai",
+      "level": 3,
+      "account_id": null,
+      "username": null
+    },
+    {
+      "kind": "human",
+      "level": 0,
+      "account_id": null,
+      "username": null
+    }
+  ],
+  "game": {
+    "format": "ln-board-platform",
+    "version": 1,
+    "rule_version": "area-psk-no-suicide-7.5/freestyle-v1",
+    "config": {
+      "kind": "reversi",
+      "size": 8
+    },
+    "events": [
+      {
+        "type": "play",
+        "row": 3,
+        "col": 4
+      },
+      {
+        "type": "play",
+        "row": 3,
+        "col": 3
+      },
+      {
+        "type": "play",
+        "row": 4,
+        "col": 3
+      },
+      {
+        "type": "play",
+        "row": 3,
+        "col": 5
+      },
+      {
+        "type": "play",
+        "row": 2,
+        "col": 6
+      }
+    ],
+    "snapshot": {
+      "board": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "turn": 2,
+      "passes": 0,
+      "captures": [
+        3,
+        3
+      ],
+      "last_move": [
+        2,
+        6
+      ],
+      "outcome": null,
+      "undo_counts": [
+        0,
+        0
+      ],
+      "history_length": 5
+    }
+  }
+}

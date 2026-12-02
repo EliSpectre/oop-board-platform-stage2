@@ -1,0 +1,50 @@
+@startuml
+class GameService
+class MatchPlatform <<Facade>>
+class GameSession <<Originator>>
+class Position <<Memento>>
+abstract class GameRules { + initial_position(size)
+ + apply(position,action,seen) }
+class GomokuRules
+class GoRules
+class ReversiRules
+abstract class MoveController { + choose(session) }
+class HumanController
+class AIController
+class Player
+abstract class AIStrategy { + choose(session) }
+class RandomAI
+class HeuristicAI
+class MCTSAI
+class AccountRepository <<Repository>>
+class JsonGameStore
+class RecordingStore
+class ReplayController
+class ReplayFrame
+class RemotePlatform <<Proxy>>
+class NetworkRoom
+class GameTCPServer
+GameService <|-- MatchPlatform
+GameRules <|-- GomokuRules
+GameRules <|-- GoRules
+GameRules <|-- ReversiRules
+GameSession --> GameRules
+GameSession --> Position
+MatchPlatform --> GameSession
+MatchPlatform --> AccountRepository
+MatchPlatform --> Player
+Player --> MoveController
+MoveController <|-- HumanController
+MoveController <|-- AIController
+AIController --> AIStrategy
+AIStrategy <|-- RandomAI
+RandomAI <|-- HeuristicAI
+RandomAI <|-- MCTSAI
+JsonGameStore <|-- RecordingStore
+MatchPlatform --> RecordingStore
+MatchPlatform --> ReplayController
+ReplayController --> ReplayFrame
+GameTCPServer --> NetworkRoom
+NetworkRoom --> MatchPlatform
+RemotePlatform ..> NetworkRoom : TCP JSON
+@enduml

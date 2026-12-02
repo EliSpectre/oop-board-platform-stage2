@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "manifest_files": 89,
+  "validated_recordings": 6,
+  "independently_replayed_benchmark_games": 64,
+  "reexecuted_local_demo_commands": 121,
+  "matched_network_demo_commands": 4,
+  "video_present_locally": true,
+  "video_seconds": 239.5,
+  "video_uploaded": false
+}

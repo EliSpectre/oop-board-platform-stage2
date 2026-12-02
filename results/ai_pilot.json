@@ -1,0 +1,2538 @@
+{
+  "protocol": "all fixed seeds, each color, complete legal games; no omitted results",
+  "seed_start": 0,
+  "seed_pairs": 2,
+  "mcts_iterations": 160,
+  "ai_source_sha256": "93f8e3edf55c76a926e3009ce1f6b7caaf125af1d6258346ce9fb17a1a3a9541",
+  "summary": [
+    {
+      "a_level": 2,
+      "b_level": 1,
+      "games": 4,
+      "wins": 4,
+      "draws": 0,
+      "losses": 0,
+      "win_rate": 1.0,
+      "decisive_win_wilson_95": [
+        0.5101091635454027,
+        1.0
+      ],
+      "mean_game_seconds": 0.016241699922829866
+    },
+    {
+      "a_level": 3,
+      "b_level": 2,
+      "games": 4,
+      "wins": 4,
+      "draws": 0,
+      "losses": 0,
+      "win_rate": 1.0,
+      "decisive_win_wilson_95": [
+        0.5101091635454027,
+        1.0
+      ],
+      "mean_game_seconds": 4.27091947500594
+    }
+  ],
+  "games": [
+    {
+      "a_level": 2,
+      "b_level": 1,
+      "a_color": 1,
+      "seed": 0,
+      "winner": 1,
+      "a_result": "win",
+      "black_discs": 39,
+      "white_discs": 25,
+      "seconds": 0.016719399951398373,
+      "moves": [
+        {
+          "type": "play",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 8
+        }
+      ]
+    },
+    {
+      "a_level": 2,
+      "b_level": 1,
+      "a_color": 2,
+      "seed": 0,
+      "winner": 2,
+      "a_result": "win",
+      "black_discs": 17,
+      "white_discs": 46,
+      "seconds": 0.016808699816465378,
+      "moves": [
+        {
+          "type": "play",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 7
+        }
+      ]
+    },
+    {
+      "a_level": 2,
+      "b_level": 1,
+      "a_color": 1,
+      "seed": 1,
+      "winner": 1,
+      "a_result": "win",
+      "black_discs": 38,
+      "white_discs": 26,
+      "seconds": 0.014243499841541052,
+      "moves": [
+        {
+          "type": "play",
+          "row": 5,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 2
+        }
+      ]
+    },
+    {
+      "a_level": 2,
+      "b_level": 1,
+      "a_color": 2,
+      "seed": 1,
+      "winner": 2,
+      "a_result": "win",
+      "black_discs": 14,
+      "white_discs": 50,
+      "seconds": 0.017195200081914663,
+      "moves": [
+        {
+          "type": "play",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 1
+        }
+      ]
+    },
+    {
+      "a_level": 3,
+      "b_level": 2,
+      "a_color": 1,
+      "seed": 0,
+      "winner": 1,
+      "a_result": "win",
+      "black_discs": 62,
+      "white_discs": 2,
+      "seconds": 4.1938773998990655,
+      "moves": [
+        {
+          "type": "play",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 7
+        }
+      ]
+    },
+    {
+      "a_level": 3,
+      "b_level": 2,
+      "a_color": 2,
+      "seed": 0,
+      "winner": 2,
+      "a_result": "win",
+      "black_discs": 17,
+      "white_discs": 47,
+      "seconds": 4.247126500122249,
+      "moves": [
+        {
+          "type": "play",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 1
+        }
+      ]
+    },
+    {
+      "a_level": 3,
+      "b_level": 2,
+      "a_color": 1,
+      "seed": 1,
+      "winner": 1,
+      "a_result": "win",
+      "black_discs": 55,
+      "white_discs": 9,
+      "seconds": 4.392747099976987,
+      "moves": [
+        {
+          "type": "play",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 1
+        }
+      ]
+    },
+    {
+      "a_level": 3,
+      "b_level": 2,
+      "a_color": 2,
+      "seed": 1,
+      "winner": 2,
+      "a_result": "win",
+      "black_discs": 8,
+      "white_discs": 56,
+      "seconds": 4.249926900025457,
+      "moves": [
+        {
+          "type": "play",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 4,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 5,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 3,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 1,
+          "col": 8
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 1
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 7
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 6
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 2
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 3
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 5
+        },
+        {
+          "type": "play",
+          "row": 7,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 8,
+          "col": 4
+        },
+        {
+          "type": "play",
+          "row": 2,
+          "col": 8
+        }
+      ]
+    }
+  ]
+}

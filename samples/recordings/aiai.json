@@ -1,0 +1,420 @@
+{
+  "format": "ln-match-recording",
+  "version": 2,
+  "match_id": "ce9a85ba0b454d1fb2a4bd5a034cb0b2",
+  "players": [
+    {
+      "kind": "ai",
+      "level": 2,
+      "account_id": null,
+      "username": null
+    },
+    {
+      "kind": "ai",
+      "level": 1,
+      "account_id": null,
+      "username": null
+    }
+  ],
+  "game": {
+    "format": "ln-board-platform",
+    "version": 1,
+    "rule_version": "area-psk-no-suicide-7.5/freestyle-v1",
+    "config": {
+      "kind": "reversi",
+      "size": 8
+    },
+    "events": [
+      {
+        "type": "play",
+        "row": 4,
+        "col": 3
+      },
+      {
+        "type": "play",
+        "row": 5,
+        "col": 3
+      },
+      {
+        "type": "play",
+        "row": 6,
+        "col": 4
+      },
+      {
+        "type": "play",
+        "row": 3,
+        "col": 5
+      },
+      {
+        "type": "play",
+        "row": 3,
+        "col": 4
+      },
+      {
+        "type": "play",
+        "row": 7,
+        "col": 5
+      },
+      {
+        "type": "play",
+        "row": 4,
+        "col": 6
+      },
+      {
+        "type": "play",
+        "row": 3,
+        "col": 3
+      },
+      {
+        "type": "play",
+        "row": 4,
+        "col": 2
+      },
+      {
+        "type": "play",
+        "row": 5,
+        "col": 2
+      },
+      {
+        "type": "play",
+        "row": 3,
+        "col": 2
+      },
+      {
+        "type": "play",
+        "row": 5,
+        "col": 6
+      },
+      {
+        "type": "play",
+        "row": 2,
+        "col": 6
+      },
+      {
+        "type": "play",
+        "row": 5,
+        "col": 1
+      },
+      {
+        "type": "play",
+        "row": 3,
+        "col": 6
+      },
+      {
+        "type": "play",
+        "row": 1,
+        "col": 6
+      },
+      {
+        "type": "play",
+        "row": 4,
+        "col": 1
+      },
+      {
+        "type": "play",
+        "row": 2,
+        "col": 4
+      },
+      {
+        "type": "play",
+        "row": 6,
+        "col": 1
+      },
+      {
+        "type": "play",
+        "row": 6,
+        "col": 3
+      },
+      {
+        "type": "play",
+        "row": 6,
+        "col": 5
+      },
+      {
+        "type": "play",
+        "row": 3,
+        "col": 1
+      },
+      {
+        "type": "play",
+        "row": 2,
+        "col": 1
+      },
+      {
+        "type": "play",
+        "row": 6,
+        "col": 2
+      },
+      {
+        "type": "play",
+        "row": 1,
+        "col": 7
+      },
+      {
+        "type": "play",
+        "row": 6,
+        "col": 6
+      },
+      {
+        "type": "play",
+        "row": 7,
+        "col": 1
+      },
+      {
+        "type": "play",
+        "row": 2,
+        "col": 2
+      },
+      {
+        "type": "play",
+        "row": 1,
+        "col": 1
+      },
+      {
+        "type": "play",
+        "row": 2,
+        "col": 5
+      },
+      {
+        "type": "play",
+        "row": 2,
+        "col": 3
+      },
+      {
+        "type": "play",
+        "row": 7,
+        "col": 2
+      },
+      {
+        "type": "play",
+        "row": 8,
+        "col": 1
+      },
+      {
+        "type": "play",
+        "row": 8,
+        "col": 2
+      },
+      {
+        "type": "play",
+        "row": 1,
+        "col": 5
+      },
+      {
+        "type": "play",
+        "row": 1,
+        "col": 3
+      },
+      {
+        "type": "play",
+        "row": 1,
+        "col": 4
+      },
+      {
+        "type": "play",
+        "row": 1,
+        "col": 2
+      },
+      {
+        "type": "play",
+        "row": 8,
+        "col": 3
+      },
+      {
+        "type": "play",
+        "row": 2,
+        "col": 7
+      },
+      {
+        "type": "play",
+        "row": 1,
+        "col": 8
+      },
+      {
+        "type": "play",
+        "row": 3,
+        "col": 7
+      },
+      {
+        "type": "play",
+        "row": 7,
+        "col": 3
+      },
+      {
+        "type": "play",
+        "row": 2,
+        "col": 8
+      },
+      {
+        "type": "play",
+        "row": 3,
+        "col": 8
+      },
+      {
+        "type": "play",
+        "row": 4,
+        "col": 7
+      },
+      {
+        "type": "play",
+        "row": 5,
+        "col": 8
+      },
+      {
+        "type": "play",
+        "row": 7,
+        "col": 4
+      },
+      {
+        "type": "play",
+        "row": 8,
+        "col": 4
+      },
+      {
+        "type": "play",
+        "row": 8,
+        "col": 5
+      },
+      {
+        "type": "play",
+        "row": 8,
+        "col": 6
+      },
+      {
+        "type": "play",
+        "row": 7,
+        "col": 6
+      },
+      {
+        "type": "play",
+        "row": 5,
+        "col": 7
+      },
+      {
+        "type": "play",
+        "row": 6,
+        "col": 7
+      },
+      {
+        "type": "play",
+        "row": 6,
+        "col": 8
+      },
+      {
+        "type": "play",
+        "row": 7,
+        "col": 8
+      },
+      {
+        "type": "play",
+        "row": 8,
+        "col": 8
+      },
+      {
+        "type": "play",
+        "row": 4,
+        "col": 8
+      },
+      {
+        "type": "play",
+        "row": 8,
+        "col": 7
+      },
+      {
+        "type": "play",
+        "row": 7,
+        "col": 7
+      }
+    ],
+    "snapshot": {
+      "board": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "turn": 1,
+      "passes": 0,
+      "captures": [
+        58,
+        52
+      ],
+      "last_move": [
+        7,
+        7
+      ],
+      "outcome": {
+        "winner": 1,
+        "reason": "棋盘已满",
+        "black_score": 38.0,
+        "white_score": 26.0,
+        "neutral": 0
+      },
+      "undo_counts": [
+        0,
+        0
+      ],
+      "history_length": 60
+    }
+  }
+}

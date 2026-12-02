@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="20" y="20" width="500" height="154" fill="white" stroke="#222" stroke-width="1.6"/>
+<polyline points="20,58 520,58" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="20,114 520,114" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="270.0" y="46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="bold">Player &lt;&lt;composition&gt;&gt;</text>
+<text x="30" y="80" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ controller: MoveController</text>
+<text x="30" y="104" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ account_id; username</text>
+<text x="30" y="139" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ choose(session): Action</text>
+<text x="30" y="163" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ label / is_ai / level / record()</text>
+<rect x="680" y="20" width="500" height="94" fill="white" stroke="#222" stroke-width="1.6"/>
+<polyline points="680,58 1180,58" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="680,78 1180,78" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="930.0" y="46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="bold">MoveController &lt;&lt;abstract&gt;&gt;</text>
+<text x="690" y="103" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ choose(session): Action</text>
+<polyline points="520,110 680,110" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="668.0,117.0 680,110 668.0,103.0" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="600" y="85" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" font-weight="normal">1</text>
+<rect x="20" y="310" width="350" height="94" fill="white" stroke="#222" stroke-width="1.6"/>
+<polyline points="20,348 370,348" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="20,368 370,368" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="195.0" y="336" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="bold">HumanController</text>
+<text x="30" y="393" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ choose(): waits for input</text>
+<rect x="420" y="310" width="350" height="106" fill="white" stroke="#222" stroke-width="1.6"/>
+<polyline points="420,348 770,348" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="420,380 770,380" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="595.0" y="336" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="bold">AIController</text>
+<text x="430" y="370" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ strategy; level</text>
+<text x="430" y="405" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ choose(session): Action</text>
+<polyline points="195,310 195,255 930,255" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="595,310 595,255" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="930,255 930,114" fill="none" stroke="#222" stroke-width="1.5"/>
+<polygon points="937.0,132.0 930,114 923.0,132.0" fill="white" stroke="#222" stroke-width="1.5"/>
+<rect x="825" y="310" width="355" height="94" fill="white" stroke="#222" stroke-width="1.6"/>
+<polyline points="825,348 1180,348" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="825,368 1180,368" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="1002.5" y="336" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="bold">AIStrategy &lt;&lt;abstract&gt;&gt;</text>
+<text x="835" y="393" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ choose(session): Action</text>
+<polyline points="770,385 825,385" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="813.0,392.0 825,385 813.0,378.0" fill="none" stroke="#222" stroke-width="1.5"/>
+<rect x="20" y="620" width="360" height="94" fill="white" stroke="#222" stroke-width="1.6"/>
+<polyline points="20,658 380,658" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="20,678 380,678" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="200.0" y="646" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="bold">RandomAI</text>
+<text x="30" y="703" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ legal_actions() / choose()</text>
+<rect x="420" y="620" width="360" height="94" fill="white" stroke="#222" stroke-width="1.6"/>
+<polyline points="420,658 780,658" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="420,678 780,678" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="600.0" y="646" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="bold">HeuristicAI</text>
+<text x="430" y="703" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ choose(): positional score</text>
+<rect x="820" y="620" width="360" height="118" fill="white" stroke="#222" stroke-width="1.6"/>
+<polyline points="820,658 1180,658" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="820,678 1180,678" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="1000.0" y="646" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="bold">MCTSAI</text>
+<text x="830" y="703" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ choose(): UCT MCTS</text>
+<text x="830" y="727" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">+ solve_endgame(): alpha-beta</text>
+<polyline points="420,667 380,667" fill="none" stroke="#222" stroke-width="1.5"/>
+<polygon points="398.0,660.0 380,667 398.0,674.0" fill="white" stroke="#222" stroke-width="1.5"/>
+<polyline points="1000,620 1000,560 200,560 200,620" fill="none" stroke="#222" stroke-width="1.5"/>
+<polygon points="193.0,602.0 200,620 207.0,602.0" fill="white" stroke="#222" stroke-width="1.5"/>
+<polyline points="200,620 200,480 1000,480 1000,404" fill="none" stroke="#222" stroke-width="1.5"/>
+<polygon points="1007.0,422.0 1000,404 993.0,422.0" fill="white" stroke="#222" stroke-width="1.5"/>
+<text x="600" y="832" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="normal">HeuristicAI and MCTSAI inherit RandomAI; clients use only choose(session).</text>
+</svg>

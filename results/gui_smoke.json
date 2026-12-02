@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "python": "3.9.1",
+  "register_login_buttons": true,
+  "board_click_flip": true,
+  "undo": true,
+  "recording_buttons": true,
+  "replay_navigation": true,
+  "ai_background_worker": true,
+  "hint_toggle": true,
+  "component_geometry": {
+    "board": {
+      "x": 14,
+      "y": 107,
+      "width": 850,
+      "height": 700
+    },
+    "status": {
+      "x": 878,
+      "y": 107,
+      "width": 388,
+      "height": 80
+    },
+    "history": {
+      "x": 878,
+      "y": 330,
+      "width": 371,
+      "height": 320
+    },
+    "hints": {
+      "x": 91,
+      "y": 815,
+      "width": 1175,
+      "height": 23
+    },
+    "timeline": {
+      "x": 878,
+      "y": 757,
+      "width": 388,
+      "height": 14
+    }
+  },
+  "verification_method": "application-owned Tk event loop; not native desktop capture"
+}

@@ -1,0 +1,969 @@
+{
+  "status": "passed",
+  "transport": "real TCP on 127.0.0.1",
+  "server_process_id": 143740,
+  "client_process_ids": [
+    144420,
+    144144
+  ],
+  "same_final_state": true,
+  "board_sha256": "c9158640ee76fbb4695a460dee251fc24f79f05282675fcbc2742643219b911d",
+  "black": {
+    "seat": "black",
+    "process_id": 144420,
+    "revision": 4,
+    "board_sha256": "c9158640ee76fbb4695a460dee251fc24f79f05282675fcbc2742643219b911d",
+    "final_state": {
+      "session": {
+        "config": {
+          "kind": "reversi",
+          "size": 8
+        },
+        "position": {
+          "board": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "turn": 1,
+          "passes": 0,
+          "captures": [
+            1,
+            1
+          ],
+          "last_move": [
+            3,
+            3
+          ],
+          "outcome": {
+            "winner": 2,
+            "reason": "黑方投子认负",
+            "black_score": null,
+            "white_score": null,
+            "neutral": null,
+            "score_note": "（含贴7.5）"
+          }
+        },
+        "history_length": 3,
+        "undo_counts": [
+          0,
+          0
+        ]
+      },
+      "players": [
+        {
+          "label": "游客",
+          "kind": "human",
+          "level": 0,
+          "games": 0,
+          "wins": 0
+        },
+        {
+          "label": "游客",
+          "kind": "human",
+          "level": 0,
+          "games": 0,
+          "wins": 0
+        }
+      ],
+      "status": "黑白棋 8×8 | 白方获胜；黑方投子认负\n有效动作 3 | 翻转 黑1 白1 | 悔棋用量 黑0/3 白0/3\n黑方：游客 · 对局0 胜0\n白方：游客 · 对局0 胜0",
+      "replay": null
+    },
+    "trace": [
+      {
+        "command": "new reversi 8",
+        "feedback": "开始黑白棋，棋盘8×8，黑方先行",
+        "revision": 1,
+        "state": {
+          "session": {
+            "config": {
+              "kind": "reversi",
+              "size": 8
+            },
+            "position": {
+              "board": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "turn": 1,
+              "passes": 0,
+              "captures": [
+                0,
+                0
+              ],
+              "last_move": null,
+              "outcome": null
+            },
+            "history_length": 0,
+            "undo_counts": [
+              0,
+              0
+            ]
+          },
+          "players": [
+            {
+              "label": "游客",
+              "kind": "human",
+              "level": 0,
+              "games": 0,
+              "wins": 0
+            },
+            {
+              "label": "游客",
+              "kind": "human",
+              "level": 0,
+              "games": 0,
+              "wins": 0
+            }
+          ],
+          "status": "黑白棋 8×8 | 轮到黑方\n有效动作 0 | 翻转 黑0 白0 | 悔棋用量 黑0/3 白0/3\n黑方：游客 · 对局0 胜0\n白方：游客 · 对局0 胜0",
+          "replay": null
+        }
+      },
+      {
+        "command": "play 3 4",
+        "feedback": "黑方落子（3,4），翻转1子",
+        "revision": 2,
+        "state": {
+          "session": {
+            "config": {
+              "kind": "reversi",
+              "size": 8
+            },
+            "position": {
+              "board": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "turn": 2,
+              "passes": 0,
+              "captures": [
+                1,
+                0
+              ],
+              "last_move": [
+                3,
+                4
+              ],
+              "outcome": null
+            },
+            "history_length": 1,
+            "undo_counts": [
+              0,
+              0
+            ]
+          },
+          "players": [
+            {
+              "label": "游客",
+              "kind": "human",
+              "level": 0,
+              "games": 0,
+              "wins": 0
+            },
+            {
+              "label": "游客",
+              "kind": "human",
+              "level": 0,
+              "games": 0,
+              "wins": 0
+            }
+          ],
+          "status": "黑白棋 8×8 | 轮到白方\n有效动作 1 | 翻转 黑1 白0 | 悔棋用量 黑0/3 白0/3\n黑方：游客 · 对局0 胜0\n白方：游客 · 对局0 胜0",
+          "replay": null
+        }
+      },
+      {
+        "command": "resign",
+        "feedback": "黑方认负；白方获胜；黑方投子认负；战绩已登记",
+        "revision": 4,
+        "state": {
+          "session": {
+            "config": {
+              "kind": "reversi",
+              "size": 8
+            },
+            "position": {
+              "board": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "turn": 1,
+              "passes": 0,
+              "captures": [
+                1,
+                1
+              ],
+              "last_move": [
+                3,
+                3
+              ],
+              "outcome": {
+                "winner": 2,
+                "reason": "黑方投子认负",
+                "black_score": null,
+                "white_score": null,
+                "neutral": null,
+                "score_note": "（含贴7.5）"
+              }
+            },
+            "history_length": 3,
+            "undo_counts": [
+              0,
+              0
+            ]
+          },
+          "players": [
+            {
+              "label": "游客",
+              "kind": "human",
+              "level": 0,
+              "games": 0,
+              "wins": 0
+            },
+            {
+              "label": "游客",
+              "kind": "human",
+              "level": 0,
+              "games": 0,
+              "wins": 0
+            }
+          ],
+          "status": "黑白棋 8×8 | 白方获胜；黑方投子认负\n有效动作 3 | 翻转 黑1 白1 | 悔棋用量 黑0/3 白0/3\n黑方：游客 · 对局0 胜0\n白方：游客 · 对局0 胜0",
+          "replay": null
+        }
+      },
+      {
+        "command": "save local_recording.json",
+        "feedback": "已将服务器录像保存到客户端本地文件",
+        "revision": 4,
+        "state": {
+          "session": {
+            "config": {
+              "kind": "reversi",
+              "size": 8
+            },
+            "position": {
+              "board": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "turn": 1,
+              "passes": 0,
+              "captures": [
+                1,
+                1
+              ],
+              "last_move": [
+                3,
+                3
+              ],
+              "outcome": {
+                "winner": 2,
+                "reason": "黑方投子认负",
+                "black_score": null,
+                "white_score": null,
+                "neutral": null,
+                "score_note": "（含贴7.5）"
+              }
+            },
+            "history_length": 3,
+            "undo_counts": [
+              0,
+              0
+            ]
+          },
+          "players": [
+            {
+              "label": "游客",
+              "kind": "human",
+              "level": 0,
+              "games": 0,
+              "wins": 0
+            },
+            {
+              "label": "游客",
+              "kind": "human",
+              "level": 0,
+              "games": 0,
+              "wins": 0
+            }
+          ],
+          "status": "黑白棋 8×8 | 白方获胜；黑方投子认负\n有效动作 3 | 翻转 黑1 白1 | 悔棋用量 黑0/3 白0/3\n黑方：游客 · 对局0 胜0\n白方：游客 · 对局0 胜0",
+          "replay": null
+        }
+      }
+    ]
+  },
+  "white": {
+    "seat": "white",
+    "process_id": 144144,
+    "revision": 4,
+    "board_sha256": "c9158640ee76fbb4695a460dee251fc24f79f05282675fcbc2742643219b911d",
+    "final_state": {
+      "session": {
+        "config": {
+          "kind": "reversi",
+          "size": 8
+        },
+        "position": {
+          "board": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "turn": 1,
+          "passes": 0,
+          "captures": [
+            1,
+            1
+          ],
+          "last_move": [
+            3,
+            3
+          ],
+          "outcome": {
+            "winner": 2,
+            "reason": "黑方投子认负",
+            "black_score": null,
+            "white_score": null,
+            "neutral": null,
+            "score_note": "（含贴7.5）"
+          }
+        },
+        "history_length": 3,
+        "undo_counts": [
+          0,
+          0
+        ]
+      },
+      "players": [
+        {
+          "label": "游客",
+          "kind": "human",
+          "level": 0,
+          "games": 0,
+          "wins": 0
+        },
+        {
+          "label": "游客",
+          "kind": "human",
+          "level": 0,
+          "games": 0,
+          "wins": 0
+        }
+      ],
+      "status": "黑白棋 8×8 | 白方获胜；黑方投子认负\n有效动作 3 | 翻转 黑1 白1 | 悔棋用量 黑0/3 白0/3\n黑方：游客 · 对局0 胜0\n白方：游客 · 对局0 胜0",
+      "replay": null
+    },
+    "trace": [
+      {
+        "command": "play 3 3",
+        "feedback": "白方落子（3,3），翻转1子",
+        "revision": 3,
+        "state": {
+          "session": {
+            "config": {
+              "kind": "reversi",
+              "size": 8
+            },
+            "position": {
+              "board": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "turn": 1,
+              "passes": 0,
+              "captures": [
+                1,
+                1
+              ],
+              "last_move": [
+                3,
+                3
+              ],
+              "outcome": null
+            },
+            "history_length": 2,
+            "undo_counts": [
+              0,
+              0
+            ]
+          },
+          "players": [
+            {
+              "label": "游客",
+              "kind": "human",
+              "level": 0,
+              "games": 0,
+              "wins": 0
+            },
+            {
+              "label": "游客",
+              "kind": "human",
+              "level": 0,
+              "games": 0,
+              "wins": 0
+            }
+          ],
+          "status": "黑白棋 8×8 | 轮到黑方\n有效动作 2 | 翻转 黑1 白1 | 悔棋用量 黑0/3 白0/3\n黑方：游客 · 对局0 胜0\n白方：游客 · 对局0 胜0",
+          "replay": null
+        }
+      },
+      {
+        "command": "save local_recording.json",
+        "feedback": "已将服务器录像保存到客户端本地文件",
+        "revision": 4,
+        "state": {
+          "session": {
+            "config": {
+              "kind": "reversi",
+              "size": 8
+            },
+            "position": {
+              "board": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "turn": 1,
+              "passes": 0,
+              "captures": [
+                1,
+                1
+              ],
+              "last_move": [
+                3,
+                3
+              ],
+              "outcome": {
+                "winner": 2,
+                "reason": "黑方投子认负",
+                "black_score": null,
+                "white_score": null,
+                "neutral": null,
+                "score_note": "（含贴7.5）"
+              }
+            },
+            "history_length": 3,
+            "undo_counts": [
+              0,
+              0
+            ]
+          },
+          "players": [
+            {
+              "label": "游客",
+              "kind": "human",
+              "level": 0,
+              "games": 0,
+              "wins": 0
+            },
+            {
+              "label": "游客",
+              "kind": "human",
+              "level": 0,
+              "games": 0,
+              "wins": 0
+            }
+          ],
+          "status": "黑白棋 8×8 | 白方获胜；黑方投子认负\n有效动作 3 | 翻转 黑1 白1 | 悔棋用量 黑0/3 白0/3\n黑方：游客 · 对局0 胜0\n白方：游客 · 对局0 胜0",
+          "replay": null
+        }
+      }
+    ]
+  }
+}

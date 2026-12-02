@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "two_tk_clients": true,
+  "challenge_login_buttons": true,
+  "mouse_callbacks_over_tcp": true,
+  "same_board_after_each_side_moved": true,
+  "effective_moves": 2,
+  "verification_method": "application-owned GUI callbacks over real TCP"
+}

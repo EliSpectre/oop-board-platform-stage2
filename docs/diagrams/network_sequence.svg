@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="710" viewBox="0 0 1200 710">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="20" y="20" width="195" height="70" fill="white" stroke="#222" stroke-width="1.6"/>
+<polyline points="20,58 215,58" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="20,78 215,78" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="117.5" y="46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="bold">CLI / GUI</text>
+<polyline points="118,105 118,675" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="330" y="20" width="195" height="70" fill="white" stroke="#222" stroke-width="1.6"/>
+<polyline points="330,58 525,58" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="330,78 525,78" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="427.5" y="46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="bold">RemotePlatform</text>
+<polyline points="428,105 428,675" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="655" y="20" width="195" height="70" fill="white" stroke="#222" stroke-width="1.6"/>
+<polyline points="655,58 850,58" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="655,78 850,78" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="752.5" y="46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="bold">NetworkRoom</text>
+<polyline points="753,105 753,675" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="985" y="20" width="195" height="70" fill="white" stroke="#222" stroke-width="1.6"/>
+<polyline points="985,58 1180,58" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="985,78 1180,78" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="1082.5" y="46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="bold">MatchPlatform</text>
+<polyline points="1083,105 1083,675" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="7 5"/>
+<polyline points="118,155 428,155" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="416.0,162.0 428,155 416.0,148.0" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="273.0" y="143" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" font-weight="normal">dispatch(Command)</text>
+<polyline points="428,215 753,215" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="741.0,222.0 753,215 741.0,208.0" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="590.5" y="203" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" font-weight="normal">JSON command + revision</text>
+<polyline points="753,300 1083,300" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="1071.0,307.0 1083,300 1071.0,293.0" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="918.0" y="288" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" font-weight="normal">seat / turn / CAS check; dispatch</text>
+<polyline points="1083,375 753,375" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="765.0,368.0 753,375 765.0,382.0" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="918.0" y="363" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" font-weight="normal">Reply + full snapshot</text>
+<polyline points="753,445 428,445" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="440.0,438.0 428,445 440.0,452.0" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="590.5" y="433" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" font-weight="normal">revision + state + feedback</text>
+<polyline points="428,505 118,505" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="130.0,498.0 118,505 130.0,512.0" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="273.0" y="493" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" font-weight="normal">render snapshot</text>
+<polyline points="428,585 753,585" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="741.0,592.0 753,585 741.0,578.0" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="590.5" y="573" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" font-weight="normal">other client: poll()</text>
+<polyline points="753,640 428,640" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="440.0,633.0 428,640 440.0,647.0" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="590.5" y="628" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" font-weight="normal">same authoritative state</text>
+<text x="600" y="701" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" font-weight="normal">TCP JSON protocol; server owns the only mutable match; replay and file paths stay client-local.</text>
+</svg>

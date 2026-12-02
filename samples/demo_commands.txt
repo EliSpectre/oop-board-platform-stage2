@@ -1,0 +1,13 @@
+hints off
+player black ai 2
+player white ai 1
+new reversi 8
+auto
+save "local_saves/demo_reversi.json"
+replay "local_saves/demo_reversi.json"
+next
+seek 20
+prev
+replayclose
+stats
+quit
