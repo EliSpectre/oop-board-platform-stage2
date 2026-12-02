@@ -8,3 +8,8 @@ docs/build/
 *.aux
 *.out
 *.toc
+data/
+*.sqlite*
+*.db
+*.bundle
+tools/build/

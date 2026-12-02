@@ -4,6 +4,9 @@ from .model import Action, GameError, Outcome, Position, Stone, neighbors
 
 
 class GameRules(ABC):
+    def initial_position(self, size):
+        return Position.empty(size)
+
     @abstractmethod
     def apply(self, position, action, seen):
         """返回新局面；非法动作抛错，不改变输入局面。"""
@@ -139,7 +142,8 @@ class GoRules(GameRules):
 class GameFactory:
     """工厂复用无状态规则策略，不为每一步重新创建规则对象。"""
     def __init__(self):
-        self._rules = {"gomoku": GomokuRules(), "go": GoRules()}
+        from .reversi import ReversiRules
+        self._rules = {"gomoku": GomokuRules(), "go": GoRules(), "reversi": ReversiRules()}
 
     def rules_for(self, kind):
         try:

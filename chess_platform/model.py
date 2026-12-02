@@ -34,13 +34,13 @@ class GameConfig:
     size: int
 
     def __post_init__(self):
-        if self.kind not in ("gomoku", "go"):
-            raise GameError("游戏类型只能为gomoku（五子棋）或go（围棋）")
+        if self.kind not in ("gomoku", "go", "reversi"):
+            raise GameError("游戏类型只能为gomoku、go或reversi（黑白棋）")
         integer(self.size, "棋盘大小", 8, 19)
 
     @property
     def title(self):
-        return "五子棋" if self.kind == "gomoku" else "围棋"
+        return {"gomoku":"五子棋", "go":"围棋", "reversi":"黑白棋"}[self.kind]
 
 
 @dataclass(frozen=True)
@@ -62,12 +62,13 @@ class Outcome:
     black_score: Optional[float] = None
     white_score: Optional[float] = None
     neutral: Optional[int] = None
+    score_note: str = "（含贴7.5）"
 
     @property
     def summary(self):
         lead = "平局" if self.winner == Stone.EMPTY else f"{self.winner.label}获胜"
         if self.black_score is not None:
-            lead += f"；黑{self.black_score:g}分，白{self.white_score:g}分（含贴7.5）"
+            lead += f"；黑{self.black_score:g}分，白{self.white_score:g}分{self.score_note}"
         return f"{lead}；{self.reason}"
 
 

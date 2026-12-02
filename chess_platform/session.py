@@ -9,7 +9,7 @@ class GameSession:
     def __init__(self, config, rules):
         self.config = config
         self.rules = rules
-        self.position = Position.empty(config.size)
+        self.position = rules.initial_position(config.size)
         self._history = []
         self._events = []
         self._undo_counts = [0, 0]
@@ -50,7 +50,9 @@ class GameSession:
             captured = sum(after.captures) - sum(before.captures)
             message = f"{before.turn.label}落子（{action.row},{action.col}）"
             if captured:
-                message += f"，提走{captured}子"
+                message += (f"，翻转{captured}子" if self.config.kind == "reversi" else f"，提走{captured}子")
+            if self.config.kind == "reversi" and after.turn == before.turn and not after.outcome:
+                message += "；对方无合法棋步，自动弃权，当前方继续"
         else:
             message = f"{before.turn.label}" + ("虚着" if action.kind == "pass" else "认负")
         if after.outcome:
