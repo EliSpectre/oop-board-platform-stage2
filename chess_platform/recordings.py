@@ -45,6 +45,8 @@ class RecordingStore(JsonGameStore):
         if players[0]["account_id"] and players[0]["account_id"] == players[1]["account_id"]:
             raise GameError("录像双方不能是同一账号")
         session = super().decode(document["game"],factory)
+        if any(p["level"] == 3 for p in players) and (session.config.kind != "reversi" or session.config.size != 8):
+            raise GameError("录像中的三级AI需使用8路黑白棋")
         session.recording_id = document["match_id"]
         session.recorded_players = players
         return session

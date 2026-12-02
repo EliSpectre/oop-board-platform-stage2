@@ -152,9 +152,12 @@ class AccountRepository:
         return True
 
     def attach_recording(self,recording_id,account_ids,path):
+        location = str(path)
+        if not location.startswith("client-download://"):
+            location = str(Path(path).resolve())
         with self.transaction() as db:
             for user_id in set(account_ids)-{None}:
-                db.execute("INSERT OR REPLACE INTO recordings VALUES(?,?,?)",(recording_id,user_id,str(Path(path).resolve())))
+                db.execute("INSERT OR REPLACE INTO recordings VALUES(?,?,?)",(recording_id,user_id,location))
 
     def recordings(self,user_id):
         with self.lock:

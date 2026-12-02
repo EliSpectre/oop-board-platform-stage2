@@ -74,7 +74,8 @@ def status_text(session):
     p, config = session.position, session.config
     text = f"{config.title} {config.size}×{config.size} | "
     text += p.outcome.summary if p.outcome else f"轮到{p.turn.label}"
-    text += f"\n有效动作 {session.history_length} | 提子 黑{p.captures[0]} 白{p.captures[1]}"
+    capture_label = "翻转" if config.kind == "reversi" else "提子"
+    text += f"\n有效动作 {session.history_length} | {capture_label} 黑{p.captures[0]} 白{p.captures[1]}"
     text += f" | 悔棋用量 黑{session.undo_counts[0]}/3 白{session.undo_counts[1]}/3"
     if config.kind == "go":
         text += f" | 连续虚着 {p.passes}/2\n面积计分，白贴7.5，禁自杀、全局同形禁着；结束前请将死子提净。"

@@ -13,3 +13,5 @@ data/
 *.db
 *.bundle
 tools/build/
+media/*.mp4
+media/*.wav
